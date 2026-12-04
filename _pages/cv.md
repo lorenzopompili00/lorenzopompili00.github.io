@@ -51,6 +51,7 @@ redirect_from:
 
 ## Outreach
 
+- **2026** &nbsp; *Outreach day for A-level mathematics students*, University of Nottingham — talk on gravitational waves, with Brian Sheridan
 - **2025** &nbsp; *Sounds of Silence: Ten Years of Gravitational-Wave Astronomy* — Berlin Lange Nacht der Astronomie 2025
 - **2024** &nbsp; *Deciphering Black Hole Symphonies: The New World of Gravitational Wave Astronomy* — Berlin Science Week 2024
 - Author of the LIGO–Virgo–KAGRA science summaries for *GWTC-5.0: Tests of General Relativity* and *Black Hole Spectroscopy and Tests of General Relativity with GW250114*

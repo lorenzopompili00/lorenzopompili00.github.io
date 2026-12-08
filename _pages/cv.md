@@ -44,7 +44,7 @@ redirect_from:
 
 ## Service
 
-- **2023 –** &nbsp; Referee for *Physical Review D* and *Classical and Quantum Gravity*
+- **2023 –** &nbsp; Referee for *Physical Review Letters*, *Physical Review D*, *Classical and Quantum Gravity* and *European Physical Journal C*
 - **2023 – 2025** &nbsp; Organizer of the weekly LIGO science meetings at the AEI
 - **2021 – 2025** &nbsp; Organizer of the weekly effective-one-body waveform-modeling meetings at the AEI
 - **2024** &nbsp; Local organizing committee, *Fundamental Physics Meets Waveforms With LISA* Workshop

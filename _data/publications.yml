@@ -14,6 +14,12 @@
 #   doi       : URL of the published version; makes the journal reference a link
 
 short:
+  - n: 23
+    authors: 'Aurora Abbondanza, Arnab Dhani, Diganta Bandopadhyay, <strong>Lorenzo Pompili</strong>, Alessandra Buonanno, Jonathan Gair'
+    title: 'Waveform inaccuracy and missing physics in LISA inference of heavy, aligned-spin black hole binaries'
+    ref: 'Submitted to Phys. Rev. D'
+    arxiv: '2612.11696'
+
   - n: 22
     authors: 'Samuel Clyne, Michael Pürrer, Nihar Gupte, Stephen R. Green, <strong>Lorenzo Pompili</strong>, Annalena Kofler'
     title: 'Mapping Systematic Biases in Gravitational-Wave Parameter Estimation'
